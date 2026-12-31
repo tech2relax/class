@@ -1,0 +1,15 @@
+{
+  "name": "Sample Site New",
+  "short_name": "SampleNew",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#111827",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192"
+    }
+  ]
+}
